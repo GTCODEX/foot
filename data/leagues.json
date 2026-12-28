@@ -60,7 +60,7 @@
   "league": "ESportsBattle",
   "format": "unknown",
   "gt": false,
-  "events": 9
+  "events": 10
  },
  "sr:tournament:BNegzVXuGShyayn10JRk5ow": {
   "name": "Europa League",
@@ -74,7 +74,7 @@
   "league": "ESportsBattle",
   "format": "2x6",
   "gt": false,
-  "events": 3
+  "events": 2
  },
  "sr:tournament:BzYmRJBkBQry0-xdE8Qwupw": {
   "name": "MLS",
@@ -102,6 +102,6 @@
   "league": "GT Sports League",
   "format": "unknown",
   "gt": true,
-  "events": 8
+  "events": 14
  }
 }

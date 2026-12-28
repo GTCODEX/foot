@@ -1,0 +1,72 @@
+name: nightly
+
+# The training pass: resolve everything final, refit, re-run the walk-forward
+# evaluation against the deployed method, rewrite the workbook and ledger, then
+# commit the reports to main. Committing here also keeps the repository active,
+# which matters because GitHub disables scheduled workflows after 60 days of
+# repository inactivity.
+
+on:
+  schedule:
+    - cron: "15 2 * * *"         # 03:15 Lagos
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore warehouse from state branch
+        env:
+          ORIGIN_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: bash scripts/state_sync.sh pull
+
+      - name: Refit, evaluate, report
+        run: python3 src/nightly.py --min-train 20
+
+      - name: Save warehouse to state branch
+        env:
+          ORIGIN_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: bash scripts/state_sync.sh push
+
+      - name: Commit reports to main
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ docs/ || true
+          if git diff --cached --quiet; then
+            echo "no report changes"
+          else
+            git commit -q -m "nightly $(date -u +%FT%TZ): refit, walk-forward evaluation, workbook"
+            git push -q origin HEAD:main
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p = 'reports/summary.json'
+          if os.path.exists(p):
+              d = json.load(open(p))
+              print(json.dumps(d, indent=2)[:2000])
+          else:
+              print("no summary.json produced")
+          PY

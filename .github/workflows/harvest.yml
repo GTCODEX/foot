@@ -1,0 +1,83 @@
+name: harvest
+
+# Collects odds snapshots + resolves results every 10 minutes, on GitHub's
+# runners. This is what makes the pipeline survive sessions dying: nothing
+# needs to stay alive on anyone's machine.
+#
+# GitHub's minimum cron interval is 5 minutes and scheduled runs are best-effort
+# (they can be delayed at times of load), so 10 minutes is a realistic cadence.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}          # manual trigger, also used as the smoke test
+
+permissions:
+  contents: write                # needed to push the state branch
+
+# Never let two harvesters run at once: concurrent runs trip SportyBet's IP
+# block (HTTP 202) and both die.
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Preflight - can this runner reach SportyBet?
+        run: |
+          code=$(curl -s -o /tmp/sports.json -w "%{http_code}" --max-time 25 \
+            "https://www.sportybet.com/api/ng/factsCenter/sportList?sportId=sr:sport:1" || echo 000)
+          echo "SportyBet responded HTTP $code"
+          if [ "$code" != "200" ]; then
+            echo "::error::SportyBet unreachable from this runner (HTTP $code)."
+            echo "GitHub runners sit in Azure US/EU regions; the feed may be geo-blocked."
+            echo "See docs/AUTOMATION.md for the fallback options."
+            exit 1
+          fi
+          python3 - <<'PY'
+          import json
+          d = json.load(open('/tmp/sports.json'))
+          print('feed reachable, top-level keys:', list(d)[:6])
+          PY
+
+      - name: Restore warehouse from state branch
+        env:
+          ORIGIN_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: bash scripts/state_sync.sh pull
+
+      - name: Snapshot, resolve, backfill one round
+        run: python3 src/harvester.py --once --backfill-rounds 1 --workers 6 --rate 5 --max-rate 9
+
+      - name: Save warehouse to state branch
+        env:
+          ORIGIN_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: bash scripts/state_sync.sh push
+
+      - name: Corpus size
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import sqlite3
+          try:
+              con = sqlite3.connect('data/gt.sqlite')
+              ev = con.execute("select count(*) from events").fetchone()[0]
+              st = con.execute("select count(*) from events where status='Ended'").fetchone()[0]
+              od = con.execute("select count(*) from odds").fetchone()[0]
+              comps = con.execute("select count(distinct tournament_name) from events").fetchone()[0]
+              print(f"corpus: {ev} events, {st} settled, {od} odds rows, {comps} competitions")
+          except Exception as e:
+              print("corpus read failed:", e)
+          PY

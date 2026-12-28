@@ -164,6 +164,32 @@ class Harvester:
             f"total {self.state['found']} found / {self.state['scanned']} ids | "
             f"rate {self.limiter.rate:.1f}/s ok={self.limiter.ok} blk={self.limiter.blocked}")
 
+    def run_once(self, backfill_rounds=1):
+        """One bounded pass: snapshot, resolve, N backfill rounds, then exit.
+        This is the mode GitHub Actions runs on a cron - the process must not
+        live forever on a runner, the schedule provides the cadence instead."""
+        log(f"harvester one-shot: next_id={self.state['next_id']} "
+            f"backfill={self.do_backfill} rounds={backfill_rounds}")
+        try:
+            self.snapshot()
+        except Exception as e:
+            log(f"snapshot failed: {type(e).__name__}: {e}")
+        try:
+            self.resolve()
+        except Exception as e:
+            log(f"resolve failed: {type(e).__name__}: {e}")
+        if self.do_backfill:
+            for i in range(backfill_rounds):
+                try:
+                    self.backfill_round()
+                except Exception as e:
+                    log(f"backfill round {i+1} failed: {type(e).__name__}: {e}")
+                    break
+        log(f"one-shot done: rate={self.limiter.rate:.1f}/s ok={self.limiter.ok} "
+            f"blk={self.limiter.blocked} next_id={self.state['next_id']} "
+            f"found={self.state['found']}")
+        return self.state
+
     def run(self):
         log(f"harvester start: next_id={self.state['next_id']} backfill={self.do_backfill}")
         next_snap = next_res = next_beat = 0.0
@@ -198,10 +224,18 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--rate", type=float, default=7.0)
     ap.add_argument("--max-rate", type=float, default=14.0)
+    ap.add_argument("--once", action="store_true",
+                    help="snapshot + resolve + one backfill round, then exit (CI mode)")
+    ap.add_argument("--backfill-rounds", type=int, default=1,
+                    help="backfill rounds to run in --once mode")
     a = ap.parse_args()
     boot = SportyBetClient()
     start = a.backfill_from or load_state(current_max_id(boot))["next_id"]
     if not a.backfill_from and not os.path.exists(STATE):
         start = current_max_id(boot)
-    Harvester(start, do_backfill=not a.no_backfill, workers=a.workers,
-              rate=a.rate, max_rate=a.max_rate).run()
+    h = Harvester(start, do_backfill=not a.no_backfill, workers=a.workers,
+                  rate=a.rate, max_rate=a.max_rate)
+    if a.once:
+        h.run_once(backfill_rounds=a.backfill_rounds)
+    else:
+        h.run()
