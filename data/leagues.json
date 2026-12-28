@@ -1,0 +1,107 @@
+{
+ "sr:tournament:DM1x2M3IySEGujruAVUPAGw": {
+  "name": "Esoccer H2H GG League",
+  "league": "EA Sports FC",
+  "format": "unknown",
+  "gt": false,
+  "events": 13
+ },
+ "sr:tournament:BfZ939hEGTW2hqDrA0s9U0A": {
+  "name": "Premier League 2x6",
+  "league": "ESportsBattle",
+  "format": "2x6",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:BAZy5Woi9cAGj4|X702Zs1w": {
+  "name": "World Cup A",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:BFX4|m8dCR|yHUdF4Yeh8KA": {
+  "name": "Volta BundesLiga",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 6
+ },
+ "sr:tournament:BrP6BB0PXTemRmpzS5|0JYg": {
+  "name": "Volta FA Cup",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:B5OLNjqs5S3aOKTqJQBN9pg": {
+  "name": "Volta Champions League A",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 20
+ },
+ "sr:tournament:BqGrfX1w|TH28HmH4||0jsg": {
+  "name": "Bundesliga",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 3
+ },
+ "sr:tournament:ByAlyk08kRSG4QO9DYZeiZQ": {
+  "name": "Champions League B",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:BSWZ6BbcKTRaChRsOKo-hcg": {
+  "name": "Club World Cup",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:BNegzVXuGShyayn10JRk5ow": {
+  "name": "Europa League",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:B-PKzsuHXRQuJzl6Wr-D3Gg": {
+  "name": "LaLiga 2x6",
+  "league": "ESportsBattle",
+  "format": "2x6",
+  "gt": false,
+  "events": 1
+ },
+ "sr:tournament:BzYmRJBkBQry0-xdE8Qwupw": {
+  "name": "MLS",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:BDja89agOTuKC-x0D02FpVw": {
+  "name": "Serie A",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:BAZ|MSTa-cdSvAC2FSS-JWA": {
+  "name": "Volta World Cup C",
+  "league": "ESportsBattle",
+  "format": "unknown",
+  "gt": false,
+  "events": 10
+ },
+ "sr:tournament:33496": {
+  "name": "GT Leagues",
+  "league": "GT Sports League",
+  "format": "unknown",
+  "gt": true,
+  "events": 14
+ }
+}
