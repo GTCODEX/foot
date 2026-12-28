@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T04:28:31Z",
+ "generated_utc": "2026-12-28T04:31:46Z",
  "n_priced": 33,
  "refits": 1,
  "methods": [
@@ -30,10 +30,10 @@
   {
    "method": "struct",
    "n": 32,
-   "logloss": 1.1030835782416697,
-   "brier": 0.670842735602135,
+   "logloss": 1.103083578516224,
+   "brier": 0.6708427357935297,
    "accuracy": 0.40625,
-   "mean_prob_realised": 0.354593744837013
+   "mean_prob_realised": 0.354593744719022
   },
   {
    "method": "blend",

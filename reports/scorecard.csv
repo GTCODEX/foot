@@ -23,7 +23,7 @@ kickoff_lagos,kickoff_utc,home,away,home_goals,away_goals,result,pick,pick_prob,
 ,2026-12-27T23:15:00Z,Sporting CP (Banega),PSV Eindhoven (Rossi),,,,Away,0.4586994904810772,2.0,,,,pass,0.0,0.9317487299495069,,,pending,sr:match:78171288
 ,2026-12-27T23:30:00Z,AS Roma (Amado),Atletico Madrid (Punk),,,,Home,0.3922453704484897,2.2,,,,pass,0.0,0.7911249375168425,,,pending,sr:match:78171218
 ,2026-12-27T23:30:00Z,RB Leipzig (Potter),FC Porto (Delpiero),,,,Home,0.4679131421188741,1.88,,,,pass,0.0,0.49774081191960795,,,pending,sr:match:78172066
-,2026-12-28T04:15:00Z,Juventus (Acid),Sl Benfica (Voodoo),3,4,,Away,0.533357498301571,1.7,,,,pass,0.0,,,,in_play,sr:match:78218910
+,2026-12-28T04:15:00Z,Juventus (Acid),Sl Benfica (Voodoo),4,5,,Away,0.533357498301571,1.7,,,,pass,0.0,,,,in_play,sr:match:78218910
 ,2026-12-28T04:30:00Z,Olympique Marseille (Walnut),Sl Benfica (Voodoo),,,,Home,0.47794187325030274,1.84,,,,pass,0.0,,,,pending,sr:match:78218948
 ,2026-12-28T04:00:00Z,Juventus (Acid),Olympique Marseille (Walnut),,,,Away,0.47528907894438704,1.94,,,,pass,0.0,0.7524,,,pending,sr:match:78219314
 ,2026-12-28T04:00:00Z,Sl Benfica (Voodoo),Bayer 04 Leverkusen (Thug),,,,Home,0.41648273325782736,2.2,,,,pass,0.0,,,,pending,sr:match:78218860
@@ -42,10 +42,10 @@ kickoff_lagos,kickoff_utc,home,away,home_goals,away_goals,result,pick,pick_prob,
 ,2026-12-28T04:14:00Z,Napoli (hrk),Roma (Kholys),4,2,,Home,0.44125020238539003,2.2,,,,pass,0.0,,,,in_play,sr:match:BAaK1Ci4jcQWeS12pZYjPbg
 ,2026-12-28T04:14:00Z,Real Madrid (zaha),Barcelona (Solya),6,5,,Home,0.5119939503688742,1.85,,,,pass,0.0,,,,in_play,sr:match:BAaK1DIFeeiaJHHHek01P9A
 ,2026-12-28T04:20:00Z,Arsenal (Maxa),B Dortmund (Ganger_29),2,1,,Home,0.47116941315128574,2.0,,,,pass,0.0,,,,in_play,sr:match:BAaK4kfqvc2W2gxMbyss5gQ
-,2026-12-28T04:20:00Z,Man City (Tesla),Juventus (Totti),3,2,,Home,0.57465242402406,1.65,,,,pass,0.0,,,,in_play,sr:match:BAaK1Bw4bf5C3WxTLnBB4hQ
-,2026-12-28T04:23:00Z,Man City (kkikus),Paris (goldfer),0,2,,Away,0.8127220348799598,1.15,,,,pass,0.0,,,,in_play,sr:match:BAaK1CI8Ad0OniVlfuCWM|g
-,2026-12-28T04:26:00Z,Bologna (KravaRK),Sassuolo (Skif),1,0,,Home,0.4416708305769357,2.25,,,,pass,0.0,,,,in_play,sr:match:BAaK1Ci-3ex-tmQnFci82oA
-,2026-12-28T04:26:00Z,Roma (Kholys),Juventus (kirman),0,1,,Away,0.5161642673637222,1.85,,,,pass,0.0,,,,in_play,sr:match:BAaK1Cit0fXeH8uX0YzVOyQ
+,2026-12-28T04:20:00Z,Man City (Tesla),Juventus (Totti),4,4,,Home,0.57465242402406,1.65,,,,pass,0.0,,,,in_play,sr:match:BAaK1Bw4bf5C3WxTLnBB4hQ
+,2026-12-28T04:23:00Z,Man City (kkikus),Paris (goldfer),1,3,,Away,0.8127220348799598,1.15,,,,pass,0.0,,,,in_play,sr:match:BAaK1CI8Ad0OniVlfuCWM|g
+,2026-12-28T04:26:00Z,Bologna (KravaRK),Sassuolo (Skif),1,1,,Home,0.4416708305769357,2.25,,,,pass,0.0,,,,in_play,sr:match:BAaK1Ci-3ex-tmQnFci82oA
+,2026-12-28T04:26:00Z,Roma (Kholys),Juventus (kirman),0,2,,Away,0.5161642673637222,1.85,,,,pass,0.0,,,,in_play,sr:match:BAaK1Cit0fXeH8uX0YzVOyQ
 ,2026-12-28T04:32:00Z,Juventus (Totti),Arsenal (Maxa),0,0,,Away,0.4372418671666907,2.08,,,,pass,0.0,,,,pending,sr:match:BAaK1Bvt|ee6aiC74k56MFQ
 ,2026-12-28T04:32:00Z,Sporting CP (w1nkos),Man City (Tesla),0,0,,Away,0.519101945643171,1.95,,,,C,0.0,,,,pending,sr:match:BAaK1BwfPewaHe5x4N334Ag
 ,2026-12-28T04:35:00Z,Man City (kkikus),River Plate (v1zzy),0,0,,Home,0.4325274111910963,2.13,,,,pass,0.0,,,,pending,sr:match:BAaK1CJFucWaUgcMAUOkAEA
