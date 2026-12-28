@@ -1,6 +1,8 @@
 name: nightly
 
-# The training pass: resolve everything final, refit, re-run the walk-forward
+# The training pass. Runs happily on GitHub-hosted runners because it never
+# touches the SportyBet feed - it trains from the warehouse in the state branch.
+# Refit, re-run the walk-forward
 # evaluation against the deployed method, rewrite the workbook and ledger, then
 # commit the reports to main. Committing here also keeps the repository active,
 # which matters because GitHub disables scheduled workflows after 60 days of
@@ -39,7 +41,9 @@ jobs:
         run: bash scripts/state_sync.sh pull
 
       - name: Refit, evaluate, report
-        run: python3 src/nightly.py --min-train 20
+        # --offline: runners cannot reach the feed, and training does not need to.
+        # It refits on the corpus and re-runs the walk-forward evaluation.
+        run: python3 src/nightly.py --min-train 20 --offline
 
       - name: Save warehouse to state branch
         env:

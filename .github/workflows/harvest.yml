@@ -7,10 +7,17 @@ name: harvest
 # GitHub's minimum cron interval is 5 minutes and scheduled runs are best-effort
 # (they can be delayed at times of load), so 10 minutes is a realistic cadence.
 
+# SCHEDULE DISABLED ON GITHUB-HOSTED RUNNERS, by evidence.
+# A run on the ubuntu-latest runner (Azure eastus2) got HTTP 403 from
+# SportyBet's edge - datacenter IP filtering, not geo-blocking (geo answers 451).
+# So this workflow only runs on a runner whose IP the feed accepts: register a
+# self-hosted runner on your own machine and set the repo variable
+#     HARVEST_RUNNER = self-hosted
+# and the cron below works. Until then, collect with scripts/run_local.sh.
 on:
-  schedule:
-    - cron: "*/10 * * * *"
-  workflow_dispatch: {}          # manual trigger, also used as the smoke test
+  workflow_dispatch: {}          # manual trigger / smoke test
+  # schedule:
+  #   - cron: "*/10 * * * *"
 
 permissions:
   contents: write                # needed to push the state branch
@@ -23,7 +30,8 @@ concurrency:
 
 jobs:
   harvest:
-    runs-on: ubuntu-latest
+    # 'self-hosted' once HARVEST_RUNNER is set to a runner on an accepted IP
+    runs-on: ${{ vars.HARVEST_RUNNER != '' && vars.HARVEST_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -43,8 +51,9 @@ jobs:
           echo "SportyBet responded HTTP $code"
           if [ "$code" != "200" ]; then
             echo "::error::SportyBet unreachable from this runner (HTTP $code)."
-            echo "GitHub runners sit in Azure US/EU regions; the feed may be geo-blocked."
-            echo "See docs/AUTOMATION.md for the fallback options."
+            echo "GitHub-hosted runners are 403-ing: SportyBet filters datacenter IPs."
+            echo "Fix: register a self-hosted runner (set repo variable HARVEST_RUNNER)"
+            echo "or collect with scripts/run_local.sh. See docs/AUTOMATION.md."
             exit 1
           fi
           python3 - <<'PY'
