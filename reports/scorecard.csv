@@ -1,0 +1,111 @@
+kickoff_lagos,kickoff_utc,home,away,home_goals,away_goals,result,pick,pick_prob,odds_pick,fair_odds_pick,hit,pnl,value_tier,stake_pct,blend_over25,total_goals,ou_hit,status,event_id
+,2026-12-27T22:45:00Z,FC Porto (Delpiero),Manchester United FC (Viper),1,2,Away,Home,0.4076378133866801,2.3,,False,-1.0,pass,0.0,0.6848881702125409,3,True,settled,sr:match:78171536
+,2026-12-27T22:45:00Z,PSV Eindhoven (Rossi),VfB Stuttgart (Fox),5,3,Home,Home,0.41956396477599045,2.15,,True,1.15,pass,0.0,0.9339748753517194,8,True,settled,sr:match:78170778
+,2026-12-27T22:45:00Z,RB Leipzig (Potter),Atletico Madrid (Punk),3,2,Home,Away,0.4467218122821081,2.1,,False,-1.0,pass,0.0,0.7621751518125462,5,True,settled,sr:match:78171798
+,2026-12-27T22:45:00Z,Villarreal CF (Fred),Sporting CP (Banega),1,3,Away,Away,0.43402687868749923,2.2,,True,1.2000000000000002,pass,0.0,0.9972912209086594,4,True,settled,sr:match:78171170
+,2026-12-27T23:00:00Z,Aston Villa (Jack),PSV Eindhoven (Rossi),4,2,Home,Away,0.3876092549963886,2.45,,False,-1.0,pass,0.0,0.7711079450472911,6,True,settled,sr:match:78170960
+,2026-12-27T23:00:00Z,Atletico Madrid (Punk),Manchester United FC (Viper),4,2,Home,Away,0.45470282738317636,1.96,,False,-1.0,pass,0.0,0.7683945310593671,6,True,settled,sr:match:78171068
+,2026-12-27T23:00:00Z,RB Leipzig (Potter),AS Roma (Amado),3,1,Home,Home,0.47888166776130875,1.83,,True,0.8300000000000001,pass,0.0,0.4619463731331483,4,False,settled,sr:match:78172034
+,2026-12-27T23:00:00Z,Villarreal CF (Fred),VfB Stuttgart (Fox),,,,Away,0.4477184364478009,2.2,,,,pass,0.0,0.9999990000010001,,,pending,sr:match:78171038
+,2026-12-27T23:15:00Z,AS Roma (Amado),FC Porto (Delpiero),,,,Away,0.5444298075368204,1.66,,,,pass,0.0,0.7020807595963809,,,pending,sr:match:78170822
+,2026-12-27T23:15:00Z,Aston Villa (Jack),VfB Stuttgart (Fox),,,,Away,0.4124678492817604,2.3,,,,pass,0.0,0.6656669953279131,,,pending,sr:match:78171150
+,2026-12-27T21:45:00Z,Manchester City FC (Amado),Arsenal FC (Potter),1,0,Home,Home,0.4189103412616647,2.2,,True,1.2000000000000002,C,0.0,,1,,settled,sr:match:78170768
+,2026-12-27T21:45:00Z,PSV Eindhoven (Rossi),Aston Villa (Jack),2,2,Draw,Home,0.38091699169172466,2.4,,False,-1.0,C,0.0,,4,,settled,sr:match:78171268
+,2026-12-27T21:45:00Z,VfB Stuttgart (Fox),Villarreal CF (Fred),5,2,Home,Home,0.43730496206946345,2.1,,True,1.1,C,0.0,,7,,settled,sr:match:78171192
+,2026-12-27T22:00:00Z,VfB Stuttgart (Fox),Aston Villa (Jack),1,1,Draw,Home,0.4087770285480154,2.2,,False,-1.0,C,0.0,0.6639560439560439,2,False,settled,sr:match:78171064
+,2026-12-27T22:15:00Z,AFC Bournemouth (Punk),Manchester City FC (Amado),0,0,,Away,0.3918634852202646,2.25,,,,C,0.0,,,,in_play,sr:match:78171524
+,2026-12-27T21:45:00Z,Aston Villa (Viper),AFC Bournemouth (Punk),1,4,Away,Home,0.3953110396764373,2.25,,False,-1.0,pass,0.0,,5,,settled,sr:match:78171108
+,2026-12-27T22:00:00Z,Aston Villa (Viper),Arsenal FC (Potter),0,1,Away,Away,0.39145143169362256,2.25,,True,1.25,pass,0.0,,1,,settled,sr:match:78170744
+,2026-12-27T22:00:00Z,Manchester United FC (Delpiero),Manchester City FC (Amado),1,2,Away,Home,0.5725796336729927,1.51,,False,-1.0,pass,0.0,0.5828099173553719,3,True,settled,sr:match:78171008
+,2026-12-27T22:00:00Z,PSV Eindhoven (Rossi),Sporting CP (Banega),1,2,Away,Home,0.40532523185937636,2.15,,False,-1.0,pass,0.0,,3,,settled,sr:match:78171040
+,2026-12-27T22:15:00Z,Manchester United FC (Delpiero),Arsenal FC (Potter),0,0,,Away,0.3831312246934399,2.25,,,,pass,0.0,,,,in_play,sr:match:78170776
+,2026-12-27T23:15:00Z,RB Leipzig (Potter),Manchester United FC (Viper),,,,Home,0.36437489594136513,2.45,,,,pass,0.0,0.489124569430232,,,pending,sr:match:78171958
+,2026-12-27T23:15:00Z,Sporting CP (Banega),PSV Eindhoven (Rossi),,,,Away,0.4586994904810772,2.0,,,,pass,0.0,0.9317487299495069,,,pending,sr:match:78171288
+,2026-12-27T23:30:00Z,AS Roma (Amado),Atletico Madrid (Punk),,,,Home,0.3922453704484897,2.2,,,,pass,0.0,0.7911249375168425,,,pending,sr:match:78171218
+,2026-12-27T23:30:00Z,RB Leipzig (Potter),FC Porto (Delpiero),,,,Home,0.4679131421188741,1.88,,,,pass,0.0,0.49774081191960795,,,pending,sr:match:78172066
+,2026-12-28T04:15:00Z,Juventus (Acid),Sl Benfica (Voodoo),,,,Away,0.533357498301571,1.7,,,,pass,0.0,,,,pending,sr:match:78218910
+,2026-12-28T04:30:00Z,Olympique Marseille (Walnut),Sl Benfica (Voodoo),,,,Home,0.47794187325030274,1.84,,,,pass,0.0,,,,pending,sr:match:78218948
+,2026-12-28T04:00:00Z,Juventus (Acid),Olympique Marseille (Walnut),,,,Away,0.47528907894438704,1.94,,,,pass,0.0,0.7524,,,pending,sr:match:78219314
+,2026-12-28T04:00:00Z,Sl Benfica (Voodoo),Bayer 04 Leverkusen (Thug),,,,Home,0.41648273325782736,2.2,,,,pass,0.0,,,,pending,sr:match:78218860
+,2026-12-28T04:15:00Z,Olympiacos Piraeus (Scorpion),Olympique Marseille (Walnut),,,,Away,0.4080669700651095,2.2,,,,pass,0.0,0.7531,,,pending,sr:match:78219328
+,2026-12-28T04:30:00Z,Olympiacos Piraeus (Scorpion),Bayer 04 Leverkusen (Thug),,,,Away,0.44088614303744345,2.0,,,,pass,0.0,,,,pending,sr:match:78218848
+,2026-12-28T03:47:00Z,Man City (kkikus),Boca Juniors (reddevil),1,0,,Home,0.47039586032380315,1.95,,,,pass,0.0,,,,in_play,sr:match:BAaK1CJmqc0K1qKSEyUZt4A
+,2026-12-28T03:50:00Z,Napoli (hrk),Sassuolo (Skif),0,0,,Home,0.5623476471741322,1.72,,,,pass,0.0,,,,pending,sr:match:BAaK1CiPDfdSQvkySEUfCyQ
+,2026-12-28T03:50:00Z,Roma (Kholys),Bologna (KravaRK),0,0,,Home,0.44557234605577906,2.05,,,,pass,0.0,,,,pending,sr:match:BAaK1CiZ2e4iaopaV0vb2vQ
+,2026-12-28T03:56:00Z,Arsenal (Maxa),Man City (Tesla),0,0,,Away,0.5188981029689224,1.85,,,,pass,0.0,,,,pending,sr:match:BAaK1BwmldnyM3qZCrDzjUQ
+,2026-12-28T03:56:00Z,B Dortmund (Ganger_29),Sporting CP (w1nkos),0,0,,Home,0.4448225213794165,2.1,,,,pass,0.0,,,,pending,sr:match:BAaK4kgONcfaAVckrt40Mlg
+,2026-12-28T03:56:00Z,Atleti (k0mych),Barcelona (Solya),0,0,,Away,0.7277757166954912,1.3,,,,pass,0.0,,,,pending,sr:match:BAaK1DH4BdRm7AT5dIvEh5g
+,2026-12-28T03:59:00Z,Boca Juniors (reddevil),Real Madrid (Simaponika),0,0,,Away,0.6551655619894953,1.44,,,,pass,0.0,,,,pending,sr:match:BAaK1CI|5fCizf838HpIUGw
+,2026-12-28T04:02:00Z,Bologna (KravaRK),Napoli (hrk),0,0,,Away,0.43541381767331927,2.13,,,,pass,0.0,,,,pending,sr:match:BAaK1CiQac9m0FKXL94d4JQ
+,2026-12-28T04:02:00Z,Sassuolo (Skif),Juventus (kirman),0,0,,Away,0.5387352989319669,1.8,,,,pass,0.0,,,,pending,sr:match:BAaK1CjALdH260zQmNz0mHQ
+,2026-12-28T04:08:00Z,Man City (Tesla),B Dortmund (Ganger_29),0,0,,Home,0.5755545033610722,1.65,,,,pass,0.0,,,,pending,sr:match:BAaK4kge9dcGucSX3E8qt|g
+,2026-12-28T04:14:00Z,Napoli (hrk),Roma (Kholys),0,0,,Home,0.44125020238539003,2.2,,,,pass,0.0,,,,pending,sr:match:BAaK1Ci4jcQWeS12pZYjPbg
+,2026-12-28T04:14:00Z,Real Madrid (zaha),Barcelona (Solya),0,0,,Home,0.5119939503688742,1.85,,,,pass,0.0,,,,pending,sr:match:BAaK1DIFeeiaJHHHek01P9A
+,2026-12-28T04:20:00Z,Arsenal (Maxa),B Dortmund (Ganger_29),0,0,,Home,0.47116941315128574,2.0,,,,pass,0.0,,,,pending,sr:match:BAaK4kfqvc2W2gxMbyss5gQ
+,2026-12-28T04:20:00Z,Man City (Tesla),Juventus (Totti),0,0,,Home,0.57465242402406,1.65,,,,pass,0.0,,,,pending,sr:match:BAaK1Bw4bf5C3WxTLnBB4hQ
+,2026-12-28T04:23:00Z,Man City (kkikus),Paris (goldfer),0,0,,Away,0.8127220348799598,1.15,,,,pass,0.0,,,,pending,sr:match:BAaK1CI8Ad0OniVlfuCWM|g
+,2026-12-28T04:26:00Z,Bologna (KravaRK),Sassuolo (Skif),0,0,,Home,0.4416708305769357,2.25,,,,pass,0.0,,,,pending,sr:match:BAaK1Ci-3ex-tmQnFci82oA
+,2026-12-28T04:26:00Z,Roma (Kholys),Juventus (kirman),0,0,,Away,0.5161642673637222,1.85,,,,pass,0.0,,,,pending,sr:match:BAaK1Cit0fXeH8uX0YzVOyQ
+,2026-12-28T04:32:00Z,Juventus (Totti),Arsenal (Maxa),0,0,,Away,0.4372418671666907,2.08,,,,pass,0.0,,,,pending,sr:match:BAaK1Bvt|ee6aiC74k56MFQ
+,2026-12-28T04:32:00Z,Sporting CP (w1nkos),Man City (Tesla),0,0,,Away,0.519101945643171,1.95,,,,C,0.0,,,,pending,sr:match:BAaK1BwfPewaHe5x4N334Ag
+,2026-12-28T04:35:00Z,Man City (kkikus),River Plate (v1zzy),0,0,,Home,0.4325274111910963,2.13,,,,pass,0.0,,,,pending,sr:match:BAaK1CJFucWaUgcMAUOkAEA
+,2026-12-28T04:38:00Z,Juventus (kirman),Napoli (hrk),0,0,,Home,0.5404581347516056,1.77,,,,pass,0.0,,,,pending,sr:match:BAaK1Cif2eYiyqTPwr-iKUQ
+,2026-12-28T04:38:00Z,Sassuolo (Skif),Roma (Kholys),0,0,,Away,0.5212333043508981,1.8,,,,pass,0.0,,,,pending,sr:match:BAaK1CiL5eyq5USqXOgH4HA
+,2026-12-28T05:00:00Z,Arsenal (Grellz),Tottenham (Frantsuz),0,0,,Away,0.7385251681063726,1.25,,,,pass,0.0,,,,pending,sr:match:BAaK4BvSfd66sGnZsKJqa-A
+,2026-12-28T05:00:00Z,Man City (TikitakaMaster),Liverpool (believer),0,0,,Home,0.7710079976165188,1.22,,,,pass,0.0,,,,pending,sr:match:BAaK4BxvIf2Ou8TjLATa|dA
+,2026-12-28T05:18:00Z,Tottenham (Frantsuz),Chelsea (v1nniePuh),0,0,,Away,0.46891787168639215,1.95,,,,pass,0.0,,,,pending,sr:match:BAaK4BzBcdJ24kX54OBlfsA
+,2026-12-28T05:36:00Z,Arsenal (Grellz),Man City (TikitakaMaster),0,0,,Away,0.823462663740367,1.14,,,,pass,0.0,,,,pending,sr:match:BAaK4Bp3TdgCplQl5xfOcFg
+,2026-12-28T05:36:00Z,Chelsea (v1nniePuh),Liverpool (believer),0,0,,Home,0.7035123783095323,1.32,,,,pass,0.0,,,,pending,sr:match:BAaK4BpZIcFSRLW5m|Bgoyg
+,2026-12-28T05:50:00Z,Inter Miami CF (dirowe),Atlanta United (crinner),0,0,,Away,0.6405730771740316,1.45,,,,pass,0.0,,,,pending,sr:match:BAaK4B0ExcQy9BTPLG0FIFA
+,2026-12-28T05:50:00Z,LA Galaxy (Smetana),Los Angeles FC (Loka),0,0,,Away,0.5688240035304761,1.6,,,,pass,0.0,,,,pending,sr:match:BAaK4BsbHcQ68Czdti0opJw
+,2026-12-28T05:54:00Z,Liverpool (believer),Tottenham (Frantsuz),0,0,,Away,0.6736605379222862,1.38,,,,pass,0.0,,,,pending,sr:match:BAaK4BqcHcs2KIBuUH|dhrQ
+,2026-12-28T06:00:00Z,Aston Villa (A1ose),Roma (v1nn),0,0,,Away,0.5649656520048094,1.72,,,,pass,0.0,,,,pending,sr:match:BAaK4BT5keTmH|bda82pulA
+,2026-12-28T06:00:00Z,Porto (cl1vlind),Fenerbahce (dor1an),0,0,,Home,0.5309455539327704,1.8,,,,pass,0.0,,,,pending,sr:match:BAaK4BQosfoq5v7NVfX5nJQ
+,2026-12-28T06:02:00Z,Atlanta United (crinner),Seattle Sounders FC (kamito),0,0,,Home,0.6302110960170829,1.45,,,,pass,0.0,,,,pending,sr:match:BAaK4B3cveqqVC2h19jNntw
+,2026-12-28T06:02:00Z,Los Angeles FC (Loka),Inter Miami CF (dirowe),0,0,,Home,0.7354177651467743,1.25,,,,pass,0.0,,,,pending,sr:match:BAaK4Bq2Ffk2oDJ0jFuaBoQ
+,2026-12-28T06:12:00Z,Tottenham (Frantsuz),Man City (TikitakaMaster),0,0,,Away,0.6213059897150996,1.5,,,,pass,0.0,,,,pending,sr:match:BAaK4BrxecNSCz9FGBSzl4A
+,2026-12-28T06:12:00Z,Fenerbahce (dor1an),Salzburg (SPACE),0,0,,Away,0.5060289193965318,1.85,,,,pass,0.0,,,,pending,sr:match:BAaK4BRlbedmTaMmahDk8Ig
+,2026-12-28T06:12:00Z,Roma (v1nn),Porto (cl1vlind),0,0,,Home,0.5347855948226216,1.82,,,,pass,0.0,,,,pending,sr:match:BAaK4BRwMehSoJmXDcb6Kaw
+,2026-12-28T06:14:00Z,Inter Miami CF (dirowe),LA Galaxy (Smetana),0,0,,Away,0.5455513233448487,1.65,,,,pass,0.0,,,,pending,sr:match:BAaK4B0dfe5Or41gWqbantg
+,2026-12-28T06:14:00Z,Seattle Sounders FC (kamito),Los Angeles FC (Loka),0,0,,Away,0.7202968952819709,1.3,,,,pass,0.0,,,,pending,sr:match:BAaK4B1Umd4irA5B0PEbSZw
+,2026-12-28T06:24:00Z,Porto (cl1vlind),Aston Villa (A1ose),0,0,,Home,0.4242531867612731,2.6,,,,A,1.61,,,,pending,sr:match:BAaK4BTB7c7SPMDdtWRwTBA
+,2026-12-28T06:26:00Z,LA Galaxy (Smetana),Seattle Sounders FC (kamito),0,0,,Home,0.6183950780334045,1.5,,,,pass,0.0,,,,pending,sr:match:BAaK4Bwnrecyd1uGy-tAlRw
+,2026-12-28T06:26:00Z,Los Angeles FC (Loka),Atlanta United (crinner),0,0,,Home,0.5213946655824804,1.72,,,,pass,0.0,,,,pending,sr:match:BAaK4Bqbzfk--PcF3IEk|QA
+,2026-12-28T06:36:00Z,Aston Villa (A1ose),Salzburg (SPACE),0,0,,Home,0.4777560189169456,2.01,,,,pass,0.0,,,,pending,sr:match:BAaK4BQ|2eby8oK4-KPDGaw
+,2026-12-28T06:48:00Z,Fenerbahce (dor1an),Aston Villa (A1ose),0,0,,Away,0.5651683721536621,1.65,,,,pass,0.0,,,,pending,sr:match:BAaK4BS2PceGwiOg3MSVL|A
+,2026-12-28T06:48:00Z,Salzburg (SPACE),Porto (cl1vlind),0,0,,Away,0.4513254849868386,2.3,,,,B,0.73,,,,pending,sr:match:BAaK4BRxEdr-iccGHr0h1Dg
+,2026-12-28T13:40:00Z,Bayern Munchen (pimchik),Liverpool (Mapiston),0,0,,Home,0.5469815393795968,1.7,,,,pass,0.0,,,,pending,sr:match:BAaK3QmfcfIeJlMtEN7HiyQ
+,2026-12-28T13:49:00Z,Liverpool (Mapiston),Paris (Kostolom89),0,0,,Home,0.45649154586260704,1.95,,,,pass,0.0,,,,pending,sr:match:BAaK3Qn3Qf3ifrMWaoPzUuA
+,2026-12-28T13:49:00Z,Real Madrid (Dreamer),Bayern Munchen (pimchik),0,0,,Away,0.6098576035546388,1.55,,,,pass,0.0,,,,pending,sr:match:BAaK3Qmdodg2BbEwvTnLDAQ
+,2026-12-28T13:58:00Z,Bayern Munchen (pimchik),Atleti (Nemo),0,0,,Home,0.6895077419777467,1.35,,,,pass,0.0,,,,pending,sr:match:BAaK3QnXMc|iPibzBqrw09Q
+,2026-12-28T13:58:00Z,Paris (Kostolom89),Real Madrid (Dreamer),0,0,,Away,0.5289368652307933,1.75,,,,pass,0.0,,,,pending,sr:match:BAaK3QmcxcZWw4cZ9ADOeJA
+,2026-12-28T03:47:00Z,Real Madrid (Simaponika),River Plate (v1zzy),0,0,,Home,0.5611019905313133,1.7,,,,pass,0.0,,,,in_play,sr:match:BAaK1CI8tdR-cKwZ27Hhrdg
+,2026-12-28T03:50:00Z,FC Bayern Munchen (TROOPER),Atletico De Madrid (HAYMAKER),0,0,,Home,0.3481061293044596,2.5,,,,pass,0.0,,,,pending,sr:match:D058281226
+,2026-12-28T03:53:00Z,Atlanta United (GLORY),New York City FC (DUSK),0,0,,Away,0.46676892499211947,1.91,,,,pass,0.0,,,,pending,sr:match:D059281226
+,2026-12-28T03:57:00Z,Manchester UTD (GREED),Arsenal (DIRECTOR),0,0,,Away,0.4377173107847624,2.1,,,,pass,0.0,,,,pending,sr:match:D307281226
+,2026-12-28T03:59:00Z,River Plate (v1zzy),Paris (goldfer),0,0,,Away,0.7864617683289855,1.2,,,,pass,0.0,,,,pending,sr:match:BAaK1CJiedkaRe6hU00aWlg
+,2026-12-28T04:08:00Z,Inter Miami CF (ORACLE),Whitecaps FC (ASSASSIN),0,0,,Home,0.4129969043114474,2.1,,,,pass,0.0,,,,pending,sr:match:D062281226
+,2026-12-28T04:08:00Z,Sporting CP (w1nkos),Juventus (Totti),0,0,,Away,0.4896563300078178,1.9,,,,pass,0.0,,,,pending,sr:match:BAaK1Bw|TdsG8mMeipkiYJg
+,2026-12-28T04:14:00Z,Juventus (kirman),Bologna (KravaRK),0,0,,Home,0.5370789167589544,1.7,,,,pass,0.0,,,,pending,sr:match:BAaK1CiI6eEGJOFpMTsu|uQ
+,2026-12-28T04:38:00Z,Whitecaps FC (ASSASSIN),Atlanta United (GLORY),0,0,,Home,0.543699088954458,1.67,,,,pass,0.0,,,,pending,sr:match:D068281226
+,2026-12-28T04:42:00Z,Manchester City (THREAT),Arsenal (DIRECTOR),0,0,,Away,0.4462889996853861,2.05,,,,pass,0.0,,,,pending,sr:match:D309281226
+,2026-12-28T05:54:00Z,Man City (TikitakaMaster),Chelsea (v1nniePuh),0,0,,Home,0.6408374672308664,1.44,,,,pass,0.0,,,,pending,sr:match:BAaK4BsrocnWLcoJ1wy8VPQ
+,2026-12-28T06:12:00Z,Chelsea (v1nniePuh),Arsenal (Grellz),0,0,,Home,0.7427847254178578,1.25,,,,pass,0.0,,,,pending,sr:match:BAaK4BuWqcIaQNIULfLzxFA
+,2026-12-28T06:24:00Z,Salzburg (SPACE),Roma (v1nn),0,0,,Away,0.6170479277777973,1.5,,,,pass,0.0,,,,pending,sr:match:BAaK4BQ78cbmnELJfymodUA
+,2026-12-28T06:38:00Z,Seattle Sounders FC (kamito),Inter Miami CF (dirowe),0,0,,Away,0.5009959655153696,1.85,,,,pass,0.0,,,,pending,sr:match:BAaK4BuOTeim9yIJTavhwIA
+,2026-12-28T13:40:00Z,Atleti (Nemo),Real Madrid (Dreamer),0,0,,Away,0.5904414185832909,1.57,,,,pass,0.0,,,,pending,sr:match:BAaK3QnIQeXWy2PnValZKsQ
+,2026-12-28T14:07:00Z,Real Madrid (Dreamer),Liverpool (Mapiston),0,0,,Away,0.4831626086507332,1.92,,,,pass,0.0,,,,pending,sr:match:BAaK3Qn85cEW8QpRQPsTx5Q
+,2026-12-28T14:16:00Z,Liverpool (Mapiston),Atleti (Nemo),0,0,,Home,0.6480112219352084,1.42,,,,pass,0.0,,,,pending,sr:match:BAaK3QmwQe-WSGj2x-ejuIg
+,2026-12-28T04:05:00Z,Colombia (RIVAL),Mexico (HAYMAKER),0,0,,Away,0.3879393358562025,2.3,,,,pass,0.0,,,,pending,sr:match:D061281226
+,2026-12-28T04:11:00Z,Real Madrid (Simaponika),Man City (kkikus),0,0,,Home,0.6093210192786129,1.55,,,,pass,0.0,,,,pending,sr:match:BAaK1CJNrdq-QujD140Ah0Q
+,2026-12-28T04:23:00Z,New York City FC (DUSK),Inter Miami CF (ORACLE),0,0,,Away,0.5223492309405112,1.7,,,,pass,0.0,,,,pending,sr:match:D065281226
+,2026-12-28T05:18:00Z,Liverpool (believer),Arsenal (Grellz),0,0,,Home,0.5054055948735584,1.82,,,,pass,0.0,,,,pending,sr:match:BAaK4Bx9Qc2alqWK8OynbgA
+,2026-12-28T06:36:00Z,Roma (v1nn),Fenerbahce (dor1an),0,0,,Home,0.6970064272661993,1.33,,,,pass,0.0,,,,pending,sr:match:BAaK4BUSLes-IDOlI0gsNwQ
+,2026-12-28T06:38:00Z,Atlanta United (crinner),LA Galaxy (Smetana),0,0,,Home,0.4854976270188692,1.9,,,,pass,0.0,,,,pending,sr:match:BAaK4B2dDeNapytArvgDdjg
+,2026-12-28T14:07:00Z,Atleti (Nemo),Paris (Kostolom89),0,0,,Home,0.48912258350428417,1.85,,,,pass,0.0,,,,pending,sr:match:BAaK3QnXGffeHxu9xhe5c9A
+,2026-12-28T14:16:00Z,Paris (Kostolom89),Bayern Munchen (pimchik),0,0,,Away,0.6093767286447125,1.5,,,,pass,0.0,,,,pending,sr:match:BAaK3QnJkeM6KU9uuOEdvGA
+,2026-12-28T04:45:00Z,Bayer 04 Leverkusen (Thug),Juventus (Acid),,,,Home,0.516569000156531,1.72,,,,pass,0.0,,,,pending,sr:match:78219272
+,2026-12-28T04:50:00Z,USA (TROOPER),Mexico (HAYMAKER),0,0,,Home,0.3950339191804269,2.25,,,,pass,0.0,,,,pending,sr:match:D071281226
+,2026-12-28T04:45:00Z,Olympiacos Piraeus (Scorpion),Sl Benfica (Voodoo),,,,Home,0.425271822662242,2.05,,,,pass,0.0,,,,pending,sr:match:78219112
+,2026-12-28T04:53:00Z,Atlanta United (GLORY),Inter Miami CF (ORACLE),0,0,,Away,0.5510263486896662,1.62,,,,pass,0.0,,,,pending,sr:match:D072281226
+,2026-12-28T04:35:00Z,Real Madrid (Simaponika),Paris (goldfer),0,0,,Away,0.549191932838102,1.65,,,,pass,0.0,,,,pending,sr:match:BAaK1CJd3dm6vTMN3wbDhHg

@@ -1,0 +1,39 @@
+{
+ "generated_utc": "2026-12-27T22:46:52Z",
+ "n_priced": 9,
+ "refits": 0,
+ "methods": [
+  {
+   "method": "base",
+   "n": 9,
+   "logloss": 1.0986122886681098,
+   "brier": 0.6666666666666667,
+   "accuracy": 0.2222222222222222,
+   "mean_prob_realised": 0.3333333333333333
+  },
+  {
+   "method": "prop",
+   "n": 9,
+   "logloss": 1.205192291851708,
+   "brier": 0.7299707562746612,
+   "accuracy": 0.3333333333333333,
+   "mean_prob_realised": 0.3154008425882544
+  },
+  {
+   "method": "struct",
+   "n": 9,
+   "logloss": 1.2209215330224457,
+   "brier": 0.7406701599388289,
+   "accuracy": 0.3333333333333333,
+   "mean_prob_realised": 0.31187603180716444
+  },
+  {
+   "method": "shin",
+   "n": 9,
+   "logloss": 1.2219154323893733,
+   "brier": 0.7384338600421396,
+   "accuracy": 0.3333333333333333,
+   "mean_prob_realised": 0.3136781922321014
+  }
+ ]
+}

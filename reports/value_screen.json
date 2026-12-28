@@ -1,0 +1,366 @@
+{
+ "generated_utc": "2026-12-28T03:50:23Z",
+ "n_fixtures": 8,
+ "rows": [
+  {
+   "event_id": "sr:match:78219314",
+   "kickoff_lagos": "2026-12-28 05:00",
+   "fixture": "Juventus (Acid) v Olympique Marseille (Walnut)",
+   "fair_home": 0.26499905653411654,
+   "fair_draw": 0.2705696072720709,
+   "fair_away": 0.4644313361938125,
+   "odds_home": 3.4,
+   "odds_draw": 3.33,
+   "odds_away": 1.94,
+   "overround_1x2": 0.9009967922159962,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.54,
+     "fair_odds": 1.867174216081249,
+     "fair_prob": 0.5355686638061874,
+     "edge": -0.1752242577384714,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.21,
+     "fair_odds": 1.3709327304832921,
+     "fair_prob": 0.7294303927279291,
+     "edge": -0.11738922479920588,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.21,
+     "fair_odds": 1.360542471257953,
+     "fair_prob": 0.7350009434658834,
+     "edge": -0.11064885840628114,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.11064885840628114,
+   "best_market": "Double Chance",
+   "best_outcome": "Draw or Away",
+   "best_offered": 1.21
+  },
+  {
+   "event_id": "sr:match:78218860",
+   "kickoff_lagos": "2026-12-28 05:00",
+   "fixture": "Sl Benfica (Voodoo) v Bayer 04 Leverkusen (Thug)",
+   "fair_home": 0.40762220381110187,
+   "fair_draw": 0.2187241093620547,
+   "fair_away": 0.3736536868268434,
+   "odds_home": 2.2,
+   "odds_draw": 4.1,
+   "odds_away": 2.4,
+   "overround_1x2": 0.896768848384424,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.36,
+     "fair_odds": 1.5965608465608465,
+     "fair_prob": 0.6263463131731566,
+     "edge": -0.148169014084507,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.17,
+     "fair_odds": 1.2799575821845175,
+     "fair_prob": 0.7812758906379453,
+     "edge": -0.08590720795360396,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.42,
+     "fair_odds": 1.6881118881118882,
+     "fair_prob": 0.5923777961888981,
+     "edge": -0.1588235294117648,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.08590720795360396,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.17
+  },
+  {
+   "event_id": "sr:match:78218910",
+   "kickoff_lagos": "2026-12-28 05:15",
+   "fixture": "Juventus (Acid) v Sl Benfica (Voodoo)",
+   "fair_home": 0.26654720573412477,
+   "fair_draw": 0.2113338559749132,
+   "fair_away": 0.522118938290962,
+   "odds_home": 3.33,
+   "odds_draw": 4.2,
+   "odds_away": 1.7,
+   "overround_1x2": 0.8876021950946354,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.67,
+     "fair_odds": 2.0925708928989923,
+     "fair_prob": 0.477881061709038,
+     "edge": -0.20193862694590659,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.15,
+     "fair_odds": 1.267963646691281,
+     "fair_prob": 0.7886661440250868,
+     "edge": -0.09303393437115026,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.2,
+     "fair_odds": 1.3634142617193465,
+     "fair_prob": 0.7334527942658752,
+     "edge": -0.11985664688094977,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.09303393437115026,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.15
+  },
+  {
+   "event_id": "sr:match:78219328",
+   "kickoff_lagos": "2026-12-28 05:15",
+   "fixture": "Olympiacos Piraeus (Scorpion) v Olympique Marseille (Walnut)",
+   "fair_home": 0.33512544802867383,
+   "fair_draw": 0.26120071684587814,
+   "fair_away": 0.403673835125448,
+   "odds_home": 2.65,
+   "odds_draw": 3.4,
+   "odds_away": 2.2,
+   "overround_1x2": 0.8880824372759857,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.42,
+     "fair_odds": 1.6769346356123216,
+     "fair_prob": 0.5963261648745519,
+     "edge": -0.15321684587813633,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.21,
+     "fair_odds": 1.3535476046088537,
+     "fair_prob": 0.7387992831541219,
+     "edge": -0.1060528673835125,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.3,
+     "fair_odds": 1.5040431266846361,
+     "fair_prob": 0.6648745519713262,
+     "edge": -0.13566308243727598,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.1060528673835125,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.21
+  },
+  {
+   "event_id": "sr:match:78218848",
+   "kickoff_lagos": "2026-12-28 05:30",
+   "fixture": "Olympiacos Piraeus (Scorpion) v Bayer 04 Leverkusen (Thug)",
+   "fair_home": 0.34143138542350626,
+   "fair_draw": 0.2232435981615233,
+   "fair_away": 0.4353250164149704,
+   "odds_home": 2.55,
+   "odds_draw": 3.9,
+   "odds_away": 2.0,
+   "overround_1x2": 0.8706500328299408,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.47,
+     "fair_odds": 1.7709302325581395,
+     "fair_prob": 0.5646749835850295,
+     "edge": -0.1699277741300066,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.16,
+     "fair_odds": 1.287404902789518,
+     "fair_prob": 0.7767564018384767,
+     "edge": -0.09896257386736707,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.31,
+     "fair_odds": 1.5184446660019941,
+     "fair_prob": 0.6585686145764937,
+     "edge": -0.13727511490479316,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.09896257386736707,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.16
+  },
+  {
+   "event_id": "sr:match:78218948",
+   "kickoff_lagos": "2026-12-28 05:30",
+   "fixture": "Olympique Marseille (Walnut) v Sl Benfica (Voodoo)",
+   "fair_home": 0.4723346828609986,
+   "fair_draw": 0.21727395411605938,
+   "fair_away": 0.31039136302294196,
+   "odds_home": 1.84,
+   "odds_draw": 4.0,
+   "odds_away": 2.8,
+   "overround_1x2": 0.8690958164642375,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.26,
+     "fair_odds": 1.4500978473581214,
+     "fair_prob": 0.689608636977058,
+     "edge": -0.13109311740890695,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.16,
+     "fair_odds": 1.2775862068965518,
+     "fair_prob": 0.7827260458839406,
+     "edge": -0.09203778677462904,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.56,
+     "fair_odds": 1.895140664961637,
+     "fair_prob": 0.5276653171390013,
+     "edge": -0.1768421052631579,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.09203778677462904,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.16
+  },
+  {
+   "event_id": "sr:match:78219272",
+   "kickoff_lagos": "2026-12-28 05:45",
+   "fixture": "Bayer 04 Leverkusen (Thug) v Juventus (Acid)",
+   "fair_home": 0.5045759110965844,
+   "fair_draw": 0.22838699133845397,
+   "fair_away": 0.2670370975649616,
+   "odds_home": 1.72,
+   "odds_draw": 3.8,
+   "odds_away": 3.25,
+   "overround_1x2": 0.8678705670861251,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.2,
+     "fair_odds": 1.3643255295429209,
+     "fair_prob": 0.7329629024350384,
+     "edge": -0.120444517077954,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.16,
+     "fair_odds": 1.2959864449857037,
+     "fair_prob": 0.771613008661546,
+     "edge": -0.10492890995260662,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.64,
+     "fair_odds": 2.0184727032822036,
+     "fair_prob": 0.49542408890341555,
+     "edge": -0.18750449419839854,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.10492890995260662,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.16
+  },
+  {
+   "event_id": "sr:match:78219112",
+   "kickoff_lagos": "2026-12-28 05:45",
+   "fixture": "Olympiacos Piraeus (Scorpion) v Sl Benfica (Voodoo)",
+   "fair_home": 0.42409259467355886,
+   "fair_draw": 0.23497022137318796,
+   "fair_away": 0.3409371839532532,
+   "odds_home": 2.05,
+   "odds_draw": 3.7,
+   "odds_away": 2.55,
+   "overround_1x2": 0.8693898190807956,
+   "checks": [
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Draw",
+     "offered": 1.31,
+     "fair_odds": 1.5173060528559248,
+     "fair_prob": 0.6590628160467469,
+     "edge": -0.13662771097876159,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Home or Away",
+     "offered": 1.18,
+     "fair_odds": 1.3071386603995299,
+     "fair_prob": 0.7650297786268121,
+     "edge": -0.09726486122036182,
+     "basis": "1X2 de-vig"
+    },
+    {
+     "market": "Double Chance",
+     "outcome": "Draw or Away",
+     "offered": 1.45,
+     "fair_odds": 1.7363902439024392,
+     "fair_prob": 0.5759074053264411,
+     "edge": -0.16493426227666041,
+     "basis": "1X2 de-vig"
+    }
+   ],
+   "best_edge": -0.09726486122036182,
+   "best_market": "Double Chance",
+   "best_outcome": "Home or Away",
+   "best_offered": 1.18
+  }
+ ]
+}
