@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T09:28:17Z",
+ "generated_utc": "2026-12-30T09:17:08Z",
  "n_priced": 33,
  "refits": 1,
  "methods": [
@@ -30,26 +30,26 @@
   {
    "method": "struct",
    "n": 32,
-   "logloss": 1.103083578516224,
-   "brier": 0.6708427357935297,
+   "logloss": 1.1030835778943515,
+   "brier": 0.6708427353304547,
    "accuracy": 0.40625,
-   "mean_prob_realised": 0.354593744719022
+   "mean_prob_realised": 0.35459374490169027
   },
   {
    "method": "blend",
    "n": 13,
-   "logloss": 1.1853945550870657,
-   "brier": 0.7310697668693893,
+   "logloss": 1.1853945545833908,
+   "brier": 0.7310697663130216,
    "accuracy": 0.3076923076923077,
-   "mean_prob_realised": 0.3293131662611954
+   "mean_prob_realised": 0.32931316622434903
   },
   {
    "method": "model",
    "n": 13,
-   "logloss": 1.2141765166517293,
-   "brier": 0.7597980792688153,
+   "logloss": 1.2141765296263891,
+   "brier": 0.7597980895467782,
    "accuracy": 0.3076923076923077,
-   "mean_prob_realised": 0.3300719810125864
+   "mean_prob_realised": 0.33007196930383176
   }
  ]
 }

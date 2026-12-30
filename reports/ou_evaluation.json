@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T09:28:26Z",
+ "generated_utc": "2026-12-30T09:17:23Z",
  "n_cases": 33,
  "refits": 2,
  "calibration": {
-  "scale": 1.0238456960030295,
-  "phi": 2.3740230645796956e-07,
+  "scale": 1.0238428093840324,
+  "phi": 3.3033135354357826e-07,
   "n": 30,
-  "mean_pred": 4.7533221114080435,
+  "mean_pred": 4.7533356637388176,
   "mean_actual": 4.866666666666666,
   "note": "fitted on settled totals"
  },
