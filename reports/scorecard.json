@@ -12,7 +12,7 @@
   "mean_pick_prob": 0.457,
   "ou_scored": 9,
   "ou_hits": 7,
-  "generated_utc": "2026-12-30T09:16:33Z",
+  "generated_utc": "2026-12-31T09:20:32Z",
   "logloss_published": 0.7962,
   "logloss_market": 0.7978,
   "brier_published": 0.4605,
