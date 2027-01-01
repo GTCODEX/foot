@@ -1,6 +1,6 @@
 # GT Leagues (eFootball) — Statistical Forecasting Model
 
-_Generated 2026-12-31 09:21 UTC · data window 2026-12-26 → 2026-12-28 · 68 results · 106 live fixtures_
+_Generated 2027-01-01 09:41 UTC · data window 2026-12-26 → 2026-12-28 · 68 results · 106 live fixtures_
 
 ## 1. What this forecasts
 
